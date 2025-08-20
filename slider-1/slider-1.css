@@ -1,0 +1,85 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+    font-family: monospace , sans-serif;
+}
+
+body{
+    padding-bottom:700px;
+    background-color: #0d3a32;
+}
+
+.slider-container{
+    display: flex;
+    max-width: 55%;
+    margin:0 auto;
+    margin-top: 2rem;
+    overflow: hidden;
+    border: 2px solid #656772;
+    position: relative;
+}
+
+.slider-track{
+    display: flex;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-behavior: smooth;
+    scrollbar-width: none; /* for firefox */
+}
+.slider-track::-webkit-scrollbar{
+    display: none; /* chrome , safari */
+}
+
+.card{
+    min-width: 100%;
+    height: 60vh;
+    flex:0 0 100%;
+}
+.card img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.prev, .next{
+    margin:0.125rem;
+    padding:0.11rem;
+    border: none;
+    border-radius: 50%;
+    background-color: rgb(101, 103, 114,0.3);
+    cursor: pointer;
+    position: absolute;
+    top:50%;
+    transform: translate(0%,-50%);
+}
+.prev i,
+.next i{
+    color:whitesmoke;
+}
+.prev {
+    left:0;
+}
+.next{
+    right: 0;
+}
+.dots-container{
+    text-align: center;
+    margin-top: 1rem;
+    user-select: none;
+}
+.dot{
+    height: 0.4rem;
+    width: 0.4rem;
+    margin:0 0.125rem;
+    background-color: rgb(101, 103, 114,0.3);
+    border-radius: 50%;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.dot.active{
+    background-color: rgb(101, 103, 114,0.9);
+    outline: 1px solid rgba(245, 245, 245,0.5);
+}
